@@ -1,3 +1,7 @@
+# 1.6.4
+
+- update Retail interface versions (#3)
+
 # 1.6.3
 
 - Declare support for Retail 12.1.5 (`120105`) and use Retail terminology in the addon list and README.
